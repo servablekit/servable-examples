@@ -1,0 +1,19 @@
+[versions]
+servablekit = "0.1.0"
+# Kotlin and Ktor are ServableKit's: https://servablekit.github.io/docs/versions/
+kotlin = "2.3.21"
+ktor = "3.5.2"
+serialization = "1.11.0"
+
+[libraries]
+servable = { module = "io.github.servablekit:servable", version.ref = "servablekit" }
+servable-android = { module = "io.github.servablekit:servable-android", version.ref = "servablekit" }
+ktor-server-html-builder = { module = "io.ktor:ktor-server-html-builder", version.ref = "ktor" }
+ktor-server-test-host = { module = "io.ktor:ktor-server-test-host", version.ref = "ktor" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serialization" }
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+
+[plugins]
+servablekit-app = { id = "io.github.servablekit.app", version.ref = "servablekit" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
