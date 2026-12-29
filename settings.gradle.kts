@@ -22,7 +22,9 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "servable-example"
+rootProject.name = "servable-examples"
 
-include(":notes")
 include(":app")
+
+// Each servable has its own folder in servables/.
+include(":servables:notes")

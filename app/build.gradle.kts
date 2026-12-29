@@ -1,4 +1,4 @@
-// The app: ServableKit's screens and service, serving :notes.
+// The app: ServableKit's screens and service, serving what is in servables/.
 plugins {
     alias(libs.plugins.servablekit.app)
 }
@@ -19,5 +19,5 @@ servableApp {
 
 dependencies {
     implementation(libs.servable.android)
-    implementation(project(":notes"))
+    implementation(project(":servables:notes"))
 }
