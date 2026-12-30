@@ -1,5 +1,5 @@
 [versions]
-servablekit = "0.1.3"
+servablekit = "0.1.7"
 # Kotlin and Ktor are ServableKit's: https://servablekit.github.io/docs/versions/
 kotlin = "2.3.21"
 ktor = "3.5.2"
